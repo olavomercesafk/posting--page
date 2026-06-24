@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Post - Conexão com API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Connect<span>Feed</span></h1>
+    </header>
+
+    <main>
+        <section class="form-container">
+            <h2>Criar nova publicação</h2>
+            <form id="formulario-post">
+                <div class="field-group">
+                    <label for="titulo-input">Título</label>
+                    <input type="text" id="titulo-input" placeholder="Digite o título do post..." required>
+                </div>
+
+                <div class="field-group">
+                    <label for="conteudo-input">Conteúdo</label>
+                    <textarea id="conteudo-input" rows="4" placeholder="O que você deseja compartilhar?" required></textarea>
+                </div>
+
+                <button type="submit" id="btn-enviar">Publicar</button>
+            </form>
+        </section>
+
+        <section class="feed-container">
+            <h2>Publicações Recentes</h2>
+            <article class="post-card">
+                <h2 id="renderizador-titulo">Nenhum post publicado ainda</h2>
+                <p id="renderizador-conteudo">O conteúdo da sua requisição aparecerá aqui assim que você enviar o formulário.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 posting--page. Desenvolvido com JavaScript Assíncrono.</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
